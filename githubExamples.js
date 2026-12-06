@@ -2077,6 +2077,42 @@ export default [
                 githubUrl: 'https://github.com/achrefelouafi/Facade-crafter-threejs',
                 image: HOST + 'images/Facade-crafter-threejs.webp',
             },
+            {
+                id: 'VFXPlayground2Gen2ThreeJS',
+                name: 'VFXPlayground2Gen2ThreeJS',
+                name_en: 'VFXPlayground2Gen2ThreeJS',
+                author: 'AUTO',
+                openUrl: 'https://g2657.github.io/VFXPlayground2Gen2ThreeJS/',
+                githubUrl: 'https://github.com/achrefelouafi/VFXPlayground2Gen2ThreeJS',
+                image: HOST + 'images/VFXPlayground2Gen2ThreeJS.webp',
+            },
+            {
+                id: 'terra-world-atlas',
+                name: 'terra-world-atlas',
+                name_en: 'terra-world-atlas',
+                author: 'AUTO',
+                openUrl: 'https://github.com/Davin-96/terra-world-atlas',
+                githubUrl: 'https://github.com/Davin-96/terra-world-atlas',
+                image: HOST + 'images/terra-world-atlas.webp',
+            },
+            {
+                id: 'tongjiangapp',
+                name: 'tongjiangapp',
+                name_en: 'tongjiangapp',
+                author: 'AUTO',
+                openUrl: 'https://lab.tongjiang.app/',
+                githubUrl: 'https://github.com/sdvch/tongjiang-lab',
+                image: HOST + 'images/tongjiangapp.webp',
+            },
+            {
+                id: 'pelican-ride',
+                name: 'pelican-ride',
+                name_en: 'pelican-ride',
+                author: 'AUTO',
+                openUrl: 'https://liyue-aigc.github.io/pelican-ride/',
+                githubUrl: 'https://github.com/liyue-aigc/pelican-ride',
+                image: HOST + 'images/pelican-ride.webp',
+            },
         ]
     }
 ]
