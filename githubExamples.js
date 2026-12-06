@@ -1564,7 +1564,7 @@ export default [
                 githubUrl: 'https://github.com/jeantimex/tokyo',
                 image: HOST + 'images/tokyoThree3d.webp',
             },
-            {
+{
                 id: 'ProceduralBuildingsThreeJS',
                 name: '参数化建筑',
                 name_en: 'ProceduralBuildings',
@@ -1951,7 +1951,7 @@ export default [
                 githubUrl: 'https://github.com/fengyiqicoder/awesome-fable-5.2',
                 image: HOST + 'images/awesome-fable-5.2.webp',
             },
-            {
+{
                 id: 'lanternfall',
                 name: 'lanternfall',
                 name_en: 'lanternfall',
@@ -1960,7 +1960,7 @@ export default [
                 githubUrl: 'https://github.com/loktar00/lanternfall',
                 image: HOST + 'images/lanternfall.webp',
             },
-            {
+{
                 id: 'abyssal-garden',
                 name: 'abyssal-garden',
                 name_en: 'abyssal-garden',
@@ -1969,7 +1969,7 @@ export default [
                 githubUrl: 'https://github.com/Noniv/abyssal-garden',
                 image: HOST + 'images/abyssal-garden.webp',
             },
-            {
+{
                 id: 'crimson-loong',
                 name: 'crimson-loong',
                 name_en: 'crimson-loong',
@@ -2005,7 +2005,7 @@ export default [
                 githubUrl: 'https://github.com/MartinDelophy/yusi-wet-denier-lab',
                 image: HOST + 'images/yusi-wet-denier-lab.webp',
             },
-            {
+{
                 id: 'awesome-astra-prompts',
                 name: 'awesome-astra-prompts',
                 name_en: 'awesome-astra-prompts',
@@ -2014,7 +2014,7 @@ export default [
                 githubUrl: 'https://github.com/TripoGrowthLab/awesome-astra-prompts',
                 image: HOST + 'images/awesome-astra-prompts.webp',
             },
-            {
+{
                 id: 'threejsai',
                 name: 'threejsai',
                 name_en: 'threejsai',
@@ -2032,7 +2032,7 @@ export default [
                 githubUrl: 'https://github.com/anstapnever/one-sweep',
                 image: HOST + 'images/one-sweep.jpg',
             },
-            {
+{
                 id: 'casa-serra',
                 name: 'casa-serra',
                 name_en: 'casa-serra',
@@ -2041,7 +2041,7 @@ export default [
                 githubUrl: 'https://github.com/Sam1983Aing/casa-serra',
                 image: HOST + 'images/casa-serra.webp',
             },
-            {
+{
                 id: 'hmzq',
                 name: '幻梦-星光桌球',
                 name_en: 'hmzq',
@@ -2059,7 +2059,7 @@ export default [
                 githubUrl: 'https://github.com/agentthink/three-screen-lab',
                 image: HOST + 'images/three-screen-lab.webp',
             },
-            {
+{
                 id: 'sand3d',
                 name: 'sand3d',
                 name_en: 'sand3d',
@@ -2077,7 +2077,7 @@ export default [
                 githubUrl: 'https://github.com/achrefelouafi/Facade-crafter-threejs',
                 image: HOST + 'images/Facade-crafter-threejs.webp',
             },
-            {
+{
                 id: 'VFXPlayground2Gen2ThreeJS',
                 name: 'VFXPlayground2Gen2ThreeJS',
                 name_en: 'VFXPlayground2Gen2ThreeJS',
@@ -2086,7 +2086,7 @@ export default [
                 githubUrl: 'https://github.com/achrefelouafi/VFXPlayground2Gen2ThreeJS',
                 image: HOST + 'images/VFXPlayground2Gen2ThreeJS.webp',
             },
-            {
+{
                 id: 'terra-world-atlas',
                 name: 'terra-world-atlas',
                 name_en: 'terra-world-atlas',
@@ -2095,7 +2095,7 @@ export default [
                 githubUrl: 'https://github.com/Davin-96/terra-world-atlas',
                 image: HOST + 'images/terra-world-atlas.webp',
             },
-            {
+{
                 id: 'tongjiangapp',
                 name: 'tongjiangapp',
                 name_en: 'tongjiangapp',
