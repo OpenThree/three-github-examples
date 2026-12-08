@@ -2113,6 +2113,24 @@ export default [
                 githubUrl: 'https://github.com/liyue-aigc/pelican-ride',
                 image: HOST + 'images/pelican-ride.webp',
             },
+            {
+                id: 'hospital-twin',
+                name: 'hospital-twin',
+                name_en: 'hospital-twin',
+                author: 'AUTO',
+                openUrl: 'https://xxcool.github.io/hospital-twin/',
+                githubUrl: 'https://github.com/agentthink/hospital-digital-dashboard',
+                image: HOST + 'images/hospital-twin.webp',
+            },
+            {
+                id: 'vessel-threejs-showcase',
+                name: 'vessel-threejs-showcase',
+                name_en: 'vessel-threejs-showcase',
+                author: 'AUTO',
+                openUrl: 'https://g2657.github.io/vessel-threejs-showcase/',
+                githubUrl: 'https://github.com/achrefelouafi/vessel-threejs-showcase',
+                image: HOST + 'images/vessel-threejs-showcase.webp',
+            },
         ]
     }
 ]
