@@ -1996,7 +1996,7 @@ export default [
                 githubUrl: 'https://github.com/iamthek/bettersky-cesium',
                 image: HOST + 'images/bettersky-cesium.webp',
             },
-            {
+{
                 id: 'yusi-wet-denier-lab',
                 name: 'yusi-wet-denier-lab',
                 name_en: 'yusi-wet-denier-lab',
@@ -2068,7 +2068,7 @@ export default [
                 githubUrl: 'https://github.com/Sandflow-ai/sand3d',
                 image: HOST + 'images/sand3d.webp',
             },
-            {
+{
                 id: 'Facade-crafter-threejs',
                 name: 'Facade-crafter-threejs',
                 name_en: 'Facade-crafter-threejs',
@@ -2122,7 +2122,7 @@ export default [
                 githubUrl: 'https://github.com/agentthink/hospital-digital-dashboard',
                 image: HOST + 'images/hospital-twin.webp',
             },
-            {
+{
                 id: 'vessel-threejs-showcase',
                 name: 'vessel-threejs-showcase',
                 name_en: 'vessel-threejs-showcase',
@@ -2130,6 +2130,24 @@ export default [
                 openUrl: 'https://g2657.github.io/vessel-threejs-showcase/',
                 githubUrl: 'https://github.com/achrefelouafi/vessel-threejs-showcase',
                 image: HOST + 'images/vessel-threejs-showcase.webp',
+            },
+            {
+                id: 'astra63-cases',
+                name: 'astra63-cases',
+                name_en: 'astra63-cases',
+                author: 'AUTO',
+                openUrl: 'https://chrishkai.github.io/astra63-cases/',
+                githubUrl: 'https://github.com/ChrisHKAI/astra63-cases',
+                image: HOST + 'images/astra63-cases.webp',
+            },
+            {
+                id: 'paper-terrain',
+                name: 'paper-terrain',
+                name_en: 'paper-terrain',
+                author: 'AUTO',
+                openUrl: 'https://alexanderchen.github.io/paper-terrain/',
+                githubUrl: 'https://github.com/alexanderchen/paper-terrain',
+                image: HOST + 'images/paper-terrain.webp',
             },
         ]
     }
