@@ -2149,6 +2149,24 @@ export default [
                 githubUrl: 'https://github.com/alexanderchen/paper-terrain',
                 image: HOST + 'images/paper-terrain.webp',
             },
+            {
+                id: 'awesome-gpt-63-astra',
+                name: 'awesome-gpt-6.3-astra',
+                name_en: 'awesome-gpt-6.3-astra',
+                author: 'AUTO',
+                openUrl: 'https://flowith.io/community',
+                githubUrl: 'https://github.com/flowith-ai/awesome-gpt-6.3-astra',
+                image: HOST + 'images/awesome-gpt-6.3-astra.webp',
+            },
+            {
+                id: 'atlas-world-map',
+                name: 'atlas-world-map',
+                name_en: 'atlas-world-map',
+                author: 'AUTO',
+                openUrl: 'https://shitou186.github.io/atlas-world-map',
+                githubUrl: 'https://github.com/shitou186/atlas-world-map',
+                image: HOST + 'images/atlas-world-map.webp',
+            },
         ]
     }
 ]
